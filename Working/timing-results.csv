@@ -1,0 +1,10 @@
+
+test_id,simulation_time_ns,reset,enable,input_a,input_b,expected_output,observed_output,status
+T01,0,0,1,1,1,1,Pending,Pending
+T02,10,0,0,1,1,0,Pending,Pending
+T03,20,1,1,1,1,0,Pending,Pending
+T04,30,0,1,0,1,0,Pending,Pending
+T05,40,0,1,1,0,0,Pending,Pending
+T06,50,0,1,X,1,X,Pending,Pending
+T07,60,0,1,Z,1,X,Pending,Pending
+T08,70,0,1,1,1,1,Pending,Pending
